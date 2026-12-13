@@ -1,4 +1,4 @@
-![Ted Mosby Is a Jerk — Website](images/site.png)
+![Ted Mosby Is a Jerk — Website](assets/images/site.png)
 
 # Ted Mosby Is a Jerk
 

@@ -4,7 +4,7 @@
 
 A preservation-focused reconstruction of the archived *Ted Mosby Is a Jerk* website associated with the television series *How I Met Your Mother*.
 
-**Click <a href="https://example.com" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/tedmosbyisajerk.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 This project preserves the recovered website pages, original imagery, navigation graphics, and presentation while correcting markup issues that interfere with modern browsers. The obsolete Flash audio player has been replaced with native HTML audio playback.
 
